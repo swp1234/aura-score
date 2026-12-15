@@ -1,4 +1,4 @@
-const CACHE_NAME = 'aura-score-v5-bridge225';
+const CACHE_NAME = 'aura-score-v5-bridge225-viral1';
 const urlsToCache = [
   './',
   './index.html',
